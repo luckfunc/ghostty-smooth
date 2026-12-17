@@ -201,11 +201,14 @@ illiakrauchanka
 inv1x
 j-c-m
 j0hnm4r5
+jackdalberg
+jackfreem
 jacobsandlund
 jake-stewart
 jakeriksen
 -jamesarch Bad AI etiquette
 jamylak
+janhejzl
 jarred-sumner
 jcollie
 jesusvazquez
@@ -393,6 +396,7 @@ shorsher
 shreeve
 silveirapf
 simonbcn
+sleepychaos
 slowdub
 slsrepo
 sm010422
